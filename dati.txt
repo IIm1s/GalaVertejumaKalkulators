@@ -1,0 +1,3 @@
+karlis, majasd (60%): 5, eksamens (40%): 7, Gala vērtējums: 5.8
+janis, majasd (60%): 9, eksamens (40%): 6, Gala vērtējums: 7.8
+aleksss, majasd (60%): 2, eksamens (40%): 5, Gala vērtējums: 3.2
